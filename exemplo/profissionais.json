@@ -1,0 +1,12 @@
+{
+  "profissionais": [
+    {"nome": "Ana", "area": "Saúde", "especialidades": ["triagem", "saúde da família"],
+     "anos": 12, "oferece_mentoria": true},
+    {"nome": "Bruno", "area": "Saúde", "especialidades": ["triagem"],
+     "anos": 2, "busca_mentoria": true,
+     "casos": [{"titulo": "Fila da triagem às segundas", "tema": "triagem"}]},
+    {"nome": "Clara", "area": "Educação", "especialidades": ["alfabetização"],
+     "anos": 8, "oferece_mentoria": true, "busca_mentoria": true,
+     "casos": [{"titulo": "Turma multisseriada", "tema": "alfabetização", "resolvido": true}]}
+  ]
+}
