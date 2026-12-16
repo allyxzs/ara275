@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328">
+<rect width="760" height="328" rx="18" fill="#14181d"/>
+<text x="36" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#eef6f8">ARA 275 · Comunidades de prática</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#8fa3ad">9 profissionais em 4 áreas · simulação local</text>
+<text x="36" y="120" font-family="sans-serif" font-size="14" fill="#d7e6eb">Direito (1 mentores · 1 casos abertos)</text>
+<rect x="36" y="128" width="440" height="14" rx="7" fill="#232a31"/>
+<rect x="36" y="128" width="220" height="14" rx="7" fill="#22d3ee"/>
+<text x="268" y="141" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">2</text>
+<text x="36" y="172" font-family="sans-serif" font-size="14" fill="#d7e6eb">Educação (1 mentores · 2 casos abertos)</text>
+<rect x="36" y="180" width="440" height="14" rx="7" fill="#232a31"/>
+<rect x="36" y="180" width="220" height="14" rx="7" fill="#22d3ee"/>
+<text x="268" y="193" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">2</text>
+<text x="36" y="224" font-family="sans-serif" font-size="14" fill="#d7e6eb">Engenharia (1 mentores · 2 casos abertos)</text>
+<rect x="36" y="232" width="440" height="14" rx="7" fill="#232a31"/>
+<rect x="36" y="232" width="220" height="14" rx="7" fill="#22d3ee"/>
+<text x="268" y="245" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">2</text>
+<text x="36" y="276" font-family="sans-serif" font-size="14" fill="#d7e6eb">Saúde (2 mentores · 2 casos abertos)</text>
+<rect x="36" y="284" width="440" height="14" rx="7" fill="#232a31"/>
+<rect x="36" y="284" width="330" height="14" rx="7" fill="#22d3ee"/>
+<text x="378" y="297" font-family="sans-serif" font-size="14" font-weight="bold" fill="#22d3ee">3</text>
+</svg>
